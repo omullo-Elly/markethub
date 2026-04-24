@@ -1,0 +1,20 @@
+# Local secrets — never commit these
+local.properties
+google-services.json
+
+# Build outputs
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# Keystore
+*.jks
+*.keystore
